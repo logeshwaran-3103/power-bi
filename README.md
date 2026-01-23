@@ -2,7 +2,7 @@
 
 File Name: powerbi.pbix
 
-File Type: Power BI Project File
+File Type: coffee shop analysis 
 
 Created With: Microsoft Power BI Desktop
 
